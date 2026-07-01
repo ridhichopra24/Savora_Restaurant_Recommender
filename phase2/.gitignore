@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+node_modules/
+dist/
+.vite/
+*.pkl
+app/ml/artifacts/*.pkl
+.DS_Store
+*.log
